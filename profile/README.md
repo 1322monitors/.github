@@ -60,16 +60,28 @@ Open-source examples, client libraries and reference data in this organization. 
 | [social-trading-signals](https://github.com/1322monitors/social-trading-signals) | Python harness that hands each new post event to a strategy function you write |
 | [prediction-market-router](https://github.com/1322monitors/prediction-market-router) | TypeScript router: X posts in, keyword match and dedupe, JSON out to your own webhook |
 | [1322-benchmark](https://github.com/1322monitors/1322-benchmark) | CLI that measures publish-to-delivery timing on a JSON WebSocket feed, with p50/p90 output |
-| [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) | The published 1322 speed profiles as JSON and CSV, with the methodology |
+| [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) | Open-source Node and Python Twitter Snowflake latency verifiers plus published 1322 speed profiles (JSON/CSV) |
 | [awesome-realtime-social-monitoring](https://github.com/1322monitors/awesome-realtime-social-monitoring) | Curated list of real-time social monitoring APIs, tools and example code |
+
+## Try live payloads without an API key
+
+Stream real 60-second-delayed public events across all eight sources from the keyless sandbox ([1322.io/sandbox](https://1322.io/sandbox)):
+
+```bash
+curl -N "https://1322.io/api/v1/sandbox/stream"
+```
 
 ## Links
 
+- Public sandbox (keyless 60s-delayed SSE & JSON): [1322.io/sandbox](https://1322.io/sandbox)
 - Docs: [1322.io/docs](https://1322.io/docs)
-- Pricing: [1322.io/pricing](https://1322.io/pricing) (machine-readable: [pricing.md](https://1322.io/pricing.md))
+- Pricing: [1322.io/pricing](https://1322.io/pricing) (machine-readable: [pricing.md](https://1322.io/pricing.md)) · [2026 X API Cost Calculator](https://1322.io/blog/twitter-api-pricing)
 - Platforms: [1322.io/platforms](https://1322.io/platforms)
-- Speed: [1322.io/speed](https://1322.io/speed)
-- Docs for AI tools: [MCP server](https://1322.io/docs/mcp) · [llms.txt](https://1322.io/llms.txt)
+- Speed & Snowflake latency verification: [1322.io/speed](https://1322.io/speed)
+- AI coding agents & MCP (registered as `io.1322/docs`): [Agent quickstart](https://1322.io/agents) · [MCP server](https://1322.io/docs/mcp) · [llms.txt](https://1322.io/llms.txt)
+- 简体中文: [概览](https://1322.io/zh) · [定价](https://1322.io/zh/pricing) · [X API](https://1322.io/zh/platforms/x) · [Truth Social](https://1322.io/zh/platforms/truth) · [Instagram](https://1322.io/zh/platforms/instagram) · [Binance Square](https://1322.io/zh/platforms/binance)
+
+[![1322 API Docs MCP connector](https://glama.ai/mcp/connectors/io.1322/docs/badges/score.svg)](https://glama.ai/mcp/connectors/io.1322/docs)
 
 ## Plans, evaluation and contact
 
