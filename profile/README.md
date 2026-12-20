@@ -13,7 +13,7 @@
 | TikTok | Uploads, reposts and LIVE start and end | [Quick start](https://1322.io/docs/tiktok) · [Platform](https://1322.io/platforms/tiktok) |
 | Binance Square | Posts with coin pairs, hashtags and sentiment, plus pin changes | [Quick start](https://1322.io/docs/binance) · [Platform](https://1322.io/platforms/binance) |
 | FOMO | Theses and trades for the users and coins you track, plus token verifications and the other FOMO feed signals you subscribe to | [Quick start](https://1322.io/docs/fomo) · [Platform](https://1322.io/platforms/fomo) |
-| News | Full-text articles from 21 news outlets (plans choose up to 15) | [Quick start](https://1322.io/docs/news) · [Platform](https://1322.io/platforms/news) |
+| News | Full-text articles from 22 news outlets (all included) | [Quick start](https://1322.io/docs/news) · [Platform](https://1322.io/platforms/news) |
 
 ## How delivery works
 
