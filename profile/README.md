@@ -17,7 +17,7 @@
 
 ## How delivery works
 
-- **A WebSocket feed and key for each source.** Each source has its own WebSocket feed and its own key, shown on the API access page of your dashboard. Events arrive as JSON. WebSocket delivery is included in X, Instagram and FOMO plans. On Truth Social it is a paid add-on (+$150/month), and on YouTube, TikTok, Binance Square and News a paid add-on (+$100/month); it is included on every source in a Pack. See [pricing](https://1322.io/pricing).
+- **A WebSocket feed and key for each source.** Each source has its own WebSocket feed and its own key. The API keys are on the API access page of your dashboard, and Copy URL on the Workspace page gives the WebSocket URL of each source. Events arrive as JSON. WebSocket delivery is included in X, Instagram and FOMO plans. On Truth Social it is a paid add-on (+$150/month), and on YouTube, TikTok, Binance Square and News a paid add-on (+$100/month); it is included on every source in a Pack. See [pricing](https://1322.io/pricing).
 - **REST management.** Add and remove tracked accounts, channels, creators, coins or news outlets for each source over its REST API, or in the dashboard.
 - **Discord, Telegram and webhooks.** Events can also go to a Discord channel through the 1322 bot, a Telegram chat through the [1322 Telegram bot](https://1322.io/docs/telegram-bot), or a signed webhook (one destination per source, [guide](https://1322.io/docs/webhooks)). Telegram and signed webhooks depend on account configuration and enabled features.
 - **Server-side.** Run your client on your server: your key is private, and the API is not built for browser (CORS) requests.
